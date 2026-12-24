@@ -1,0 +1,15 @@
+{
+  "name": "refraction",
+  "description": "The Refraction documentation skills",
+  "owner": {
+    "name": "Martin Sigloch",
+    "url": "https://signalshell.com"
+  },
+  "plugins": [
+    {
+      "name": "refraction",
+      "source": "./",
+      "description": "Layered documentation for codebases kept by humans and agents: set it up, keep it in step with the code, find drift."
+    }
+  ]
+}

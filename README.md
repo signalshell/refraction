@@ -20,7 +20,7 @@ Four slash commands for working with Refraction docs in any project:
 ## Install
 
 ```sh
-claude plugin install github:signalshell/refraction
+claude plugin install refraction --marketplace signalshell/refraction
 ```
 
 ## What is Refraction?

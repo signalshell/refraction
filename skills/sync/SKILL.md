@@ -7,7 +7,11 @@ Code is authoritative — the docs follow.
 
 ## Steps
 
-1. Run `git diff HEAD~1 HEAD --name-only` (or `git diff --staged --name-only` if reviewing staged changes) to see what changed.
+1. Find what changed, uncommitted changes included (`git status --short`).
+   Use the range the user names.
+   Otherwise, on a branch, take everything since it left the main branch: `git diff --name-only $(git merge-base <main branch> HEAD)`.
+   On the main branch, take everything since the last commit that touched the docs: `git diff --name-only $(git log -1 --format=%H -- docs)`.
+   That commit may have covered only part of the changes before it; run `/refraction:check` when in doubt.
 
 2. For each changed file, determine which Refraction doc(s) are affected:
    - Changes to system boundaries, external actors, or non-goals → update `docs/system.md`

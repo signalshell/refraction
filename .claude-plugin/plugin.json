@@ -1,14 +1,19 @@
 {
-  "name": "ghostline",
-  "version": "1.0.0",
-  "description": "C4 architecture layers as plain text. C4 is great for humans but not for agents — agents work better with text than diagrams.",
+  "name": "refraction",
+  "version": "1.2.0",
+  "description": "Layered documentation for codebases kept by humans and agents: set it up, keep it in step with the code, find drift.",
   "author": {
     "name": "Martin Sigloch",
     "url": "https://signalshell.com"
   },
-  "homepage": "https://signalshell.com/ghostline",
-  "repository": "https://github.com/signalshell/ghostline",
+  "homepage": "https://signalshell.com/refraction/",
+  "repository": "https://github.com/signalshell/refraction",
   "license": "MIT",
-  "keywords": ["documentation", "architecture", "c4", "agents"],
+  "keywords": [
+    "documentation",
+    "architecture",
+    "c4",
+    "agents"
+  ],
   "skills": "./skills/"
 }

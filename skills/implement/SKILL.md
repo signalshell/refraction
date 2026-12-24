@@ -10,7 +10,11 @@ This is the "docs-first" workflow: specify what you want in the docs, then let t
 
 ## Steps
 
-1. Run `git diff HEAD~1 HEAD --name-only` (or `git diff --staged --name-only` if reviewing staged changes) to see which doc files changed.
+1. Find which doc files changed, uncommitted changes included (`git status --short -- docs`).
+   Use the range the user names.
+   Otherwise, on a branch, take everything since it left the main branch: `git diff --name-only $(git merge-base <main branch> HEAD) -- docs`.
+   On the main branch, take the last commit that touched the docs: `git log -1 --name-only --format=%H -- docs`.
+   Say which range you used, so that earlier doc changes are not missed silently.
 
 2. For each changed doc file, determine what the code needs to do differently:
    - Changes to `docs/system.md` → check whether external interfaces or system boundaries need to change
